@@ -40,8 +40,3 @@ Stop the server, delete `database/fim.db`, restart.
 **Degree Program:** BS Information Technology  
 **University:** Khwaja Fareed University of Engineering and Information Technology (KFUEIT)
 
-### Developer Signature
-
-**Mahnoor Hassan**  
-BS Information Technology  
-KFUEIT
