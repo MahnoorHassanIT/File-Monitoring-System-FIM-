@@ -31,3 +31,17 @@ Open http://127.0.0.1:5000
 
 ## Reset everything
 Stop the server, delete `database/fim.db`, restart.
+
+## Developer Information
+
+**Developer Name:** Mahnoor Hassan  
+**Registration Number:** INFT242101011  
+**Class:** INFT-6A  
+**Degree Program:** BS Information Technology  
+**University:** Khwaja Fareed University of Engineering and Information Technology (KFUEIT)
+
+### Developer Signature
+
+**Mahnoor Hassan**  
+BS Information Technology  
+KFUEIT
